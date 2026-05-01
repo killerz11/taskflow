@@ -6,6 +6,9 @@ dist
 .turbo
 *.log
 
+# Kiro IDE files
+.kiro/
+
 # Documentation files
 FRONTEND_COMPLETE.md
 FRONTEND_SETUP.md
