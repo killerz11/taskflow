@@ -1,0 +1,12 @@
+node_modules
+.env
+.env.local
+dist
+.next
+.turbo
+*.log
+
+# Documentation files
+FRONTEND_COMPLETE.md
+FRONTEND_SETUP.md
+QUICK_START.md
